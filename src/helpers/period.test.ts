@@ -1,5 +1,3 @@
-import 'temporal-polyfill/global'
-import 'temporal-polyfill/types/global'
 import { describe, expect, it } from 'vite-plus/test'
 import { isDateInPeriod, resolveDateSelection } from './period'
 

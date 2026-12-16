@@ -1,7 +1,5 @@
 import { isDateInRange } from '@edouardmisset/date'
 import { isValidNumber } from '@edouardmisset/math'
-import 'temporal-polyfill/global'
-import 'temporal-polyfill/types/global'
 import type { OrAll } from '~/app/_components/dashboard/types'
 import { PERIOD_TO_DATES, type Period } from '~/schema/generic'
 import { normalizeFilterValue } from './normalize-filter-value'

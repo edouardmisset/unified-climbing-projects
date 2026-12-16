@@ -25,7 +25,7 @@
     "allowUnusedLabels": false,
     "checkJs": true,
     /* Bundled projects */
-    "lib": ["dom", "ES2025"],
+    "lib": ["dom", "ES2025", "ESNext.Temporal"],
     "noEmit": true,
     "module": "ESNext",
     "moduleResolution": "Bundler",

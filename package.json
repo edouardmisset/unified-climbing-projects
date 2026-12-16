@@ -53,7 +53,6 @@
     "react-dom": "^19.2.8",
     "react-hook-form": "^7.87.0",
     "react-toastify": "^11.1.0",
-    "temporal-polyfill": "^1.0.3",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -97,12 +96,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.x",
+      "version": "26.x",
       "onFail": "error"
     }
   },
   "engines": {
-    "node": "24.x"
+    "node": "26.x"
   },
   "packageManager": "pnpm@11.17.0",
   "ct3aMetadata": {
